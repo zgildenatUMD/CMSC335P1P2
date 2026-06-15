@@ -1,0 +1,9 @@
+.background {
+    background-color: lightblue;
+}
+
+tr:nth-child(2n){background-color: silver}
+
+.lg {
+    background-color: gray;
+}
